@@ -50,6 +50,13 @@
             <line x1="98" y1="110" x2="360" y2="46"/><line x1="98" y1="110" x2="360" y2="78"/><line x1="98" y1="110" x2="360" y2="142"/>
             <line x1="98" y1="142" x2="360" y2="46"/><line x1="98" y1="142" x2="360" y2="78"/><line x1="98" y1="142" x2="360" y2="110"/>
           </g>
+          <!-- BEFORE: chaotic packets zipping across the tangle -->
+          <g fill="none" stroke="none">
+            <path id="mcpb1" d="M98,46 L360,142"/><path id="mcpb2" d="M98,142 L360,46"/><path id="mcpb3" d="M98,110 L360,46"/>
+          </g>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#mcpb1"/></animateMotion></circle>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" begin="-0.4s" repeatCount="indefinite"><mpath href="#mcpb2"/></animateMotion></circle>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" begin="-0.8s" repeatCount="indefinite"><mpath href="#mcpb3"/></animateMotion></circle>
           <text x="229" y="178" text-anchor="middle" fill="#FF5A4D" font-size="12">N × M custom connectors 🔥</text>
         </g>
         <!-- divider arrow -->
@@ -78,6 +85,15 @@
             <line class="spoke" x1="796" y1="92" x2="906" y2="46"/><line class="spoke" x1="796" y1="94" x2="906" y2="78"/>
             <line class="spoke" x1="796" y1="96" x2="906" y2="110"/><line class="spoke" x1="796" y1="98" x2="906" y2="142"/>
           </g>
+          <!-- AFTER: one clean flow model → MCP hub → tool -->
+          <g fill="none" stroke="none">
+            <path id="mcpf1" d="M634,46 L726,92 L796,94 L906,46"/>
+            <path id="mcpf2" d="M634,110 L726,96 L796,96 L906,110"/>
+            <path id="mcpf3" d="M634,142 L726,98 L796,98 L906,142"/>
+          </g>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#mcpf1"/></animateMotion></circle>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#mcpf2"/></animateMotion></circle>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#mcpf3"/></animateMotion></circle>
           <text x="770" y="178" text-anchor="middle" fill="#81BB42" font-size="12">N + M · build a connector once ✓</text>
         </g>
       </svg>
@@ -89,6 +105,10 @@
       <div class="chead"><div class="num">02</div><div class="ctitle">When it arrived <span class="t2">— zero to de-facto standard in ~18 months</span></div></div>
       <svg viewBox="0 0 1000 96" width="100%" style="display:block">
         <line x1="20" y1="34" x2="980" y2="34" stroke="#2b2b2b" stroke-width="2"/>
+        <!-- adoption sweep: a comet travelling the timeline left → right -->
+        <path id="mcptl" d="M20,34 L980,34" fill="none" stroke="none"/>
+        <circle r="6" fill="#E9BF35" opacity=".28"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#mcptl"/></animateMotion></circle>
+        <circle r="3.4" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#mcptl"/></animateMotion></circle>
         <g font-family="Century Gothic, sans-serif">
           <!-- nodes -->
           <g><circle class="tlDot" cx="80" cy="34" r="6" fill="#E9BF35" style="animation-delay:0s"/>
@@ -187,9 +207,9 @@
         <g stroke="#E9BF35" stroke-width="1.6" fill="none">
           <path id="p1" d="M270 67 L520 60"/><path id="p2" d="M270 78 L520 95"/><path id="p3" d="M270 90 L520 130"/>
         </g>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
         <!-- servers -->
         <g font-family="Century Gothic, sans-serif" font-size="11" font-weight="700">
           <rect x="520" y="44" width="150" height="32" rx="8" fill="#0c0c0c" stroke="#3AD0B0"/><text x="595" y="64" text-anchor="middle" fill="#fff">Filesystem server</text>

@@ -90,15 +90,15 @@
           <path id="m3" d="M670 134 L822 124" marker-end="url(#ar)"/>
         </g>
         <!-- travelling request packets (user → app → client → server → systems) -->
-        <circle r="3.6" fill="#E9BF35"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m1"/></animateMotion></circle>
-        <circle r="3.6" fill="#E9BF35"><animateMotion dur="3.6s" begin="0.9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m2"/></animateMotion></circle>
-        <circle r="3.6" fill="#E9BF35"><animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m3"/></animateMotion></circle>
+        <circle r="3.6" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m1"/></animateMotion></circle>
+        <circle r="3.6" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m2"/></animateMotion></circle>
+        <circle r="3.6" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1.8s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.85;1" calcMode="linear"><mpath href="#m3"/></animateMotion></circle>
 
         <!-- return path: result flows back along the bottom -->
         <path id="ret" d="M900 196 C 760 230, 360 230, 120 200" stroke="#3AD0B0" stroke-width="1.3" fill="none" stroke-dasharray="5 5" opacity=".7" marker-end="url(#ar2)"/>
         <marker id="ar2" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#3AD0B0"/></marker>
         <text x="510" y="242" text-anchor="middle" fill="#3AD0B0" font-size="10.5" font-weight="700" font-family="Century Gothic, sans-serif">result returns to the user</text>
-        <circle r="3" fill="#3AD0B0"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#ret"/></animateMotion></circle>
+        <circle r="3" fill="#3AD0B0"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#ret"/></animateMotion></circle>
       </svg>
     </div>
 
@@ -175,9 +175,9 @@
         <g stroke="#E9BF35" stroke-width="1.6" fill="none">
           <path id="c1" d="M270 67 L520 60"/><path id="c2" d="M270 78 L520 95"/><path id="c3" d="M270 90 L520 130"/>
         </g>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#c1"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite"><mpath href="#c2"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"><mpath href="#c3"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#c1"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.5s" repeatCount="indefinite"><mpath href="#c2"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1s" repeatCount="indefinite"><mpath href="#c3"/></animateMotion></circle>
         <!-- servers -->
         <g font-family="Century Gothic, sans-serif" font-size="11" font-weight="700">
           <rect x="520" y="44" width="150" height="32" rx="8" fill="#0c0c0c" stroke="#3AD0B0"/><text x="595" y="64" text-anchor="middle" fill="#fff">Filesystem server</text>

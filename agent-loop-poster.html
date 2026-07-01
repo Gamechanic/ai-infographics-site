@@ -37,6 +37,12 @@
             <line x1="110" y1="49" x2="184" y2="49"/><polygon points="184,49 176,45 176,53" fill="#FF5A4D" stroke="none"/>
             <line x1="290" y1="49" x2="364" y2="49"/><polygon points="364,49 356,45 356,53" fill="#FF5A4D" stroke="none"/>
           </g>
+          <!-- flow: text in → LLM → text out (it talks; note there's no action branch out) -->
+          <g fill="none" stroke="none">
+            <path id="alIn" d="M110,49 L184,49"/><path id="alOut" d="M290,49 L364,49"/>
+          </g>
+          <circle r="3" fill="#cfcfcf"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#alIn"/></animateMotion></circle>
+          <circle r="3" fill="#cfcfcf"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#alOut"/></animateMotion></circle>
           <text x="240" y="88" text-anchor="middle" fill="#FF5A4D" font-size="11">no hands — it can't act 🚫</text>
         </g>
       </svg>

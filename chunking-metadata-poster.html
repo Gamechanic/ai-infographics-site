@@ -130,6 +130,15 @@
           </g>
         </g>
 
+        <!-- active flow: source feeds BOTH lanes; the good lane streams on to precise retrieval -->
+        <g fill="none" stroke="none">
+          <path id="cmBad" d="M140,88 L176,60"/><path id="cmGood" d="M140,150 L176,168"/><path id="cmStream" d="M188,165 L654,165"/>
+        </g>
+        <circle r="3" fill="#E9BF35"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#cmBad"/></animateMotion></circle>
+        <circle r="3" fill="#E9BF35"><animateMotion dur="1.2s" begin="-0.6s" repeatCount="indefinite"><mpath href="#cmGood"/></animateMotion></circle>
+        <circle r="3" fill="#81BB42"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#cmStream"/></animateMotion></circle>
+        <circle r="3" fill="#81BB42"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#cmStream"/></animateMotion></circle>
+
         <!-- right-edge outcome label -->
         <g font-family="Century Gothic, sans-serif">
           <text x="690" y="60" fill="#FF5A4D" font-size="10" font-weight="700">→ poor</text>

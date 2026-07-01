@@ -71,6 +71,16 @@
           <!-- vertical axis arrow -->
           <line x1="150" y1="226" x2="150" y2="40" stroke="#2b2b2b" stroke-width="1.5" marker-end="url(#ar)"/>
         </g>
+        <!-- active flow: a probe rising the axis, taking on each tier's colour (each layer up = another kind of failure) -->
+        <path id="evAxis" d="M150,226 L150,40" fill="none" stroke="none"/>
+        <circle r="4.5" fill="#81BB42">
+          <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#evAxis"/></animateMotion>
+          <animate attributeName="fill" values="#81BB42;#3AD0B0;#5AA9EC;#FE9A3A;#9B5DE5;#E9BF35;#FF5A4D" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="4.5" fill="#81BB42">
+          <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#evAxis"/></animateMotion>
+          <animate attributeName="fill" values="#81BB42;#3AD0B0;#5AA9EC;#FE9A3A;#9B5DE5;#E9BF35;#FF5A4D" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/>
+        </circle>
         <!-- right-side note -->
         <text x="930" y="135" text-anchor="end" fill="#8c8c8c" font-family="Century Gothic, sans-serif" font-size="10.5">each layer up</text>
         <text x="930" y="150" text-anchor="end" fill="#8c8c8c" font-family="Century Gothic, sans-serif" font-size="10.5">adds a kind of</text>
@@ -123,7 +133,7 @@
 
         <!-- feed path (animated dot travels in ≤2.4s) -->
         <path id="feed" d="M158 84 L300 84" stroke="#E9BF35" stroke-width="1.6" fill="none" marker-end="url(#aw)"/>
-        <circle r="4" fill="#5AA9EC"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#feed"/></animateMotion></circle>
+        <circle r="4" fill="#5AA9EC"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#feed"/></animateMotion></circle>
 
         <!-- three outcome lanes -->
         <g font-family="Century Gothic, sans-serif" font-weight="700">
@@ -131,17 +141,17 @@
           <path id="pass" d="M450 60 L700 36" stroke="#2b2b2b" stroke-width="1.4" fill="none"/>
           <rect x="700" y="20" width="150" height="32" rx="8" fill="#0c0c0c" stroke="#81BB42"/>
           <text x="775" y="40" text-anchor="middle" fill="#81BB42" font-size="12">✓ PASS → release</text>
-          <circle r="4" fill="#81BB42"><animateMotion dur="2.2s" begin="0s" repeatCount="indefinite"><mpath href="#pass"/></animateMotion></circle>
+          <circle r="4" fill="#81BB42"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#pass"/></animateMotion></circle>
           <!-- REVIEW -->
           <path id="rev" d="M450 84 L700 84" stroke="#2b2b2b" stroke-width="1.4" fill="none"/>
           <rect x="700" y="68" width="150" height="32" rx="8" fill="#0c0c0c" stroke="#E9BF35"/>
           <text x="775" y="88" text-anchor="middle" fill="#E9BF35" font-size="12">⚑ REVIEW → human</text>
-          <circle r="4" fill="#E9BF35"><animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite"><mpath href="#rev"/></animateMotion></circle>
+          <circle r="4" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.7s" repeatCount="indefinite"><mpath href="#rev"/></animateMotion></circle>
           <!-- FAIL -->
           <path id="fail" d="M450 108 L700 132" stroke="#2b2b2b" stroke-width="1.4" fill="none"/>
           <rect x="700" y="116" width="150" height="32" rx="8" fill="#0c0c0c" stroke="#FF5A4D"/>
           <text x="775" y="136" text-anchor="middle" fill="#FF5A4D" font-size="12">✗ FAIL → back to fix</text>
-          <circle r="4" fill="#FF5A4D"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#fail"/></animateMotion></circle>
+          <circle r="4" fill="#FF5A4D"><animateMotion dur="2.4s" begin="-1.4s" repeatCount="indefinite"><mpath href="#fail"/></animateMotion></circle>
         </g>
 
         <!-- fail loop-back hint -->

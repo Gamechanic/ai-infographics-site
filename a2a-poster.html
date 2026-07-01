@@ -50,6 +50,13 @@
             <line x1="112" y1="110" x2="346" y2="46"/><line x1="112" y1="110" x2="346" y2="78"/><line x1="112" y1="110" x2="346" y2="142"/>
             <line x1="112" y1="142" x2="346" y2="46"/><line x1="112" y1="142" x2="346" y2="78"/><line x1="112" y1="142" x2="346" y2="110"/>
           </g>
+          <!-- BEFORE: bespoke glue packets zipping across the tangle -->
+          <g fill="none" stroke="none">
+            <path id="a2ab1" d="M112,46 L346,142"/><path id="a2ab2" d="M112,142 L346,46"/><path id="a2ab3" d="M112,110 L346,46"/>
+          </g>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#a2ab1"/></animateMotion></circle>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" begin="-0.4s" repeatCount="indefinite"><mpath href="#a2ab2"/></animateMotion></circle>
+          <circle r="2.8" fill="#FF5A4D"><animateMotion dur="1.2s" begin="-0.8s" repeatCount="indefinite"><mpath href="#a2ab3"/></animateMotion></circle>
           <text x="229" y="178" text-anchor="middle" fill="#FF5A4D" font-size="12">bespoke glue per agent pair 🔥</text>
         </g>
         <!-- divider arrow -->
@@ -78,6 +85,15 @@
             <line class="spoke" x1="796" y1="92" x2="912" y2="46"/><line class="spoke" x1="796" y1="94" x2="912" y2="78"/>
             <line class="spoke" x1="796" y1="96" x2="912" y2="110"/><line class="spoke" x1="796" y1="98" x2="912" y2="142"/>
           </g>
+          <!-- AFTER: one clean handshake agent → A2A → agent -->
+          <g fill="none" stroke="none">
+            <path id="a2af1" d="M640,46 L726,92 L796,94 L912,46"/>
+            <path id="a2af2" d="M640,110 L726,96 L796,96 L912,110"/>
+            <path id="a2af3" d="M640,142 L726,98 L796,98 L912,142"/>
+          </g>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#a2af1"/></animateMotion></circle>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#a2af2"/></animateMotion></circle>
+          <circle r="3.2" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#a2af3"/></animateMotion></circle>
           <text x="773" y="178" text-anchor="middle" fill="#81BB42" font-size="12">one handshake · any agent, any vendor ✓</text>
         </g>
       </svg>
@@ -89,6 +105,10 @@
       <div class="chead"><div class="num">02</div><div class="ctitle">What A2A is <span class="t2">— an open, vendor-neutral protocol for agents to talk to agents</span></div></div>
       <svg viewBox="0 0 1000 92" width="100%" style="display:block">
         <line x1="20" y1="34" x2="980" y2="34" stroke="#2b2b2b" stroke-width="2"/>
+        <!-- adoption sweep: a comet travelling the timeline left → right -->
+        <path id="a2atl" d="M20,34 L980,34" fill="none" stroke="none"/>
+        <circle r="6" fill="#E9BF35" opacity=".28"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#a2atl"/></animateMotion></circle>
+        <circle r="3.4" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#a2atl"/></animateMotion></circle>
         <g font-family="Century Gothic, sans-serif">
           <g><circle class="tlDot" cx="120" cy="34" r="6" fill="#E9BF35" style="animation-delay:0s"/>
             <text x="120" y="20" text-anchor="middle" fill="#E9BF35" font-size="12" font-weight="800">Apr 2025</text>
@@ -248,9 +268,9 @@
         <g stroke="#E9BF35" stroke-width="1.6" fill="none">
           <path id="a1" d="M270 64 L520 56"/><path id="a2" d="M270 76 L520 92"/><path id="a3" d="M270 88 L520 128"/>
         </g>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#a1"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite"><mpath href="#a2"/></animateMotion></circle>
-        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"><mpath href="#a3"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#a1"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite"><mpath href="#a2"/></animateMotion></circle>
+        <circle r="3.5" fill="#E9BF35"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#a3"/></animateMotion></circle>
         <!-- remote specialist agents -->
         <g font-family="Century Gothic, sans-serif" font-size="11" font-weight="700">
           <rect x="520" y="40" width="160" height="32" rx="8" fill="#0c0c0c" stroke="#5AA9EC"/><text x="600" y="60" text-anchor="middle" fill="#fff">Flights agent</text>

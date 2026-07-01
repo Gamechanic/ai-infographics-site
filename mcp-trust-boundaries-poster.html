@@ -76,6 +76,16 @@
             <line x1="612" y1="76" x2="622" y2="76"/>
             <line x1="688" y1="76" x2="698" y2="76"/>
           </g>
+          <!-- active flow: a request crossing the chain; blue (trusted) → orange (untrusted) at the gate -->
+          <path id="tbFlow" d="M66,76 L162,76 L260,76 L362,76 L466,76 L570,76 L666,76 L760,76" fill="none" stroke="none"/>
+          <circle r="3.4" fill="#5AA9EC">
+            <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#tbFlow"/></animateMotion>
+            <animate attributeName="fill" values="#5AA9EC;#5AA9EC;#FE9A3A;#FE9A3A" keyTimes="0;0.4;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="3.4" fill="#5AA9EC">
+            <animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#tbFlow"/></animateMotion>
+            <animate attributeName="fill" values="#5AA9EC;#5AA9EC;#FE9A3A;#FE9A3A" keyTimes="0;0.4;0.5;1" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/>
+          </circle>
           <text x="362" y="128" text-anchor="middle" fill="#bdbdbd" font-size="10.5">The gate is where you enforce least privilege, approval, validation &amp; logging — before the call reaches your systems.</text>
         </g>
       </svg>
@@ -122,7 +132,7 @@
           <line x1="14" y1="62" x2="466" y2="62" stroke="#1f2b1c" stroke-width="1" stroke-dasharray="3 4"/>
           <path id="readPath" d="M14 62 L466 62" fill="none" stroke="none"/>
           <circle r="6" fill="#81BB42">
-            <animateMotion dur="3s" repeatCount="indefinite"><mpath href="#readPath"/></animateMotion>
+            <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#readPath"/></animateMotion>
           </circle>
           <text x="430" y="52" text-anchor="end" fill="#81BB42" font-size="10">✓ allowed</text>
 
@@ -133,14 +143,14 @@
           <!-- approaches, then holds at the gate, then resumes after a human approves -->
           <path id="writePath" d="M14 128 L210 128" fill="none" stroke="none"/>
           <circle r="6" fill="#FF5A4D">
-            <animateMotion dur="3.2s" repeatCount="indefinite"
+            <animateMotion dur="2.4s" repeatCount="indefinite"
               keyPoints="0;1;1" keyTimes="0;0.45;1" calcMode="linear"><mpath href="#writePath"/></animateMotion>
             <animate attributeName="fill" values="#FF5A4D;#FF5A4D;#E9BF35;#81BB42;#81BB42"
-              keyTimes="0;0.45;0.6;0.8;1" dur="3.2s" repeatCount="indefinite"/>
+              keyTimes="0;0.45;0.6;0.8;1" dur="2.4s" repeatCount="indefinite"/>
           </circle>
           <!-- pause / approval indicator at the gate -->
           <text x="240" y="150" text-anchor="middle" fill="#E9BF35" font-size="14">
-            ⏸<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4;0.55;0.75;1" dur="3.2s" repeatCount="indefinite"/>
+            ⏸<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4;0.55;0.75;1" dur="2.4s" repeatCount="indefinite"/>
           </text>
           <text x="240" y="172" text-anchor="middle" fill="#bdbdbd" font-size="9">human approval</text>
           <text x="430" y="118" text-anchor="end" fill="#FF5A4D" font-size="10">⏸ paused</text>

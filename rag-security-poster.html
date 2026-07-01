@@ -56,11 +56,11 @@
           <path id="rs-d" d="M168 209 L300 138"/>
           <path id="rs-q" d="M168 40 L300 82"/>
         </g>
-        <circle r="3.4" fill="#81BB42"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#rs-a"/></animateMotion></circle>
-        <circle r="3.4" fill="#81BB42"><animateMotion dur="1.8s" begin=".45s" repeatCount="indefinite"><mpath href="#rs-b"/></animateMotion></circle>
-        <circle r="3.6" fill="#FF5A4D"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#rs-c"/></animateMotion></circle>
-        <circle r="3.4" fill="#81BB42"><animateMotion dur="1.8s" begin="1.35s" repeatCount="indefinite"><mpath href="#rs-d"/></animateMotion></circle>
-        <circle r="3.4" fill="#5AA9EC"><animateMotion dur="1.8s" begin=".2s" repeatCount="indefinite"><mpath href="#rs-q"/></animateMotion></circle>
+        <circle r="3.4" fill="#81BB42"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#rs-a"/></animateMotion></circle>
+        <circle r="3.4" fill="#81BB42"><animateMotion dur="2.4s" begin="-0.45s" repeatCount="indefinite"><mpath href="#rs-b"/></animateMotion></circle>
+        <circle r="3.6" fill="#FF5A4D"><animateMotion dur="2.4s" begin="-0.9s" repeatCount="indefinite"><mpath href="#rs-c"/></animateMotion></circle>
+        <circle r="3.4" fill="#81BB42"><animateMotion dur="2.4s" begin="-1.35s" repeatCount="indefinite"><mpath href="#rs-d"/></animateMotion></circle>
+        <circle r="3.4" fill="#5AA9EC"><animateMotion dur="2.4s" begin="-0.2s" repeatCount="indefinite"><mpath href="#rs-q"/></animateMotion></circle>
 
         <!-- security filter gate -->
         <rect x="300" y="70" width="120" height="120" rx="12" fill="#140f02" stroke="#E9BF35" stroke-width="1.6"/>
@@ -90,7 +90,7 @@
         <g fill="none">
           <path id="rs-ok" d="M420 120 L515 125"/>
         </g>
-        <circle r="3.4" fill="#3AD0B0"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#rs-ok"/></animateMotion></circle>
+        <circle r="3.4" fill="#3AD0B0"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#rs-ok"/></animateMotion></circle>
 
         <!-- grounded answer -->
         <rect x="722" y="92" width="160" height="66" rx="11" fill="#0c0c0c" stroke="#81BB42"/>
@@ -98,7 +98,7 @@
         <text x="802" y="130" text-anchor="middle" fill="#81BB42" font-size="11.5" font-weight="800" font-family="Century Gothic, sans-serif">ANSWER</text>
         <text x="802" y="147" text-anchor="middle" fill="#bdbdbd" font-size="9.5" font-family="Century Gothic, sans-serif">+ citations [1][2]</text>
         <g fill="none"><path id="rs-out" d="M690 125 L722 125"/></g>
-        <circle r="3.4" fill="#81BB42"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#rs-out"/></animateMotion></circle>
+        <circle r="3.4" fill="#81BB42"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#rs-out"/></animateMotion></circle>
         <text x="802" y="178" text-anchor="middle" fill="#8c8c8c" font-size="9.5" font-family="Century Gothic, sans-serif">no instruction came from a doc</text>
       </svg>
     </div>
@@ -196,6 +196,10 @@
       <svg viewBox="0 0 1000 96" width="100%" style="display:block">
         <line x1="60" y1="40" x2="940" y2="40" stroke="#2b2b2b" stroke-width="2"/>
         <line x1="60" y1="40" x2="940" y2="40" stroke="#E9BF35" stroke-width="2" stroke-dasharray="900" stroke-dashoffset="900" class="spoke" style="animation-duration:2.2s"/>
+        <!-- lifecycle sweep: a comet travelling the timeline left → right -->
+        <path id="rsTl" d="M60,40 L940,40" fill="none" stroke="none"/>
+        <circle r="6" fill="#E9BF35" opacity=".28"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#rsTl"/></animateMotion></circle>
+        <circle r="3.4" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#rsTl"/></animateMotion></circle>
         <g font-family="Century Gothic, sans-serif">
           <g><circle class="tlDot" cx="150" cy="40" r="6" fill="#5AA9EC" style="animation-delay:0s"/>
             <text x="150" y="26" text-anchor="middle" fill="#5AA9EC" font-size="12.5" font-weight="800">Data Prep</text>
