@@ -112,3 +112,11 @@
 .dl-bar a{ color:var(--gold); text-decoration:none; font-weight:700 }
 .dl-bar a:hover{ text-decoration:underline }
 @media print{ .dl-bar{ display:none } }
+
+/* ---- published-view only: back-to-gallery pill (added by tools/publish.py; not in source) ---- */
+.back-bar{ position:fixed; top:12px; left:14px; z-index:50; font:600 12px/1 var(--font);
+           background:rgba(18,18,18,.88); border:1px solid var(--line); border-radius:999px;
+           padding:7px 14px; backdrop-filter:blur(4px) }
+.back-bar a{ color:var(--gold); text-decoration:none; font-weight:700 }
+.back-bar a:hover{ text-decoration:underline }
+@media print{ .back-bar{ display:none } }
